@@ -1,0 +1,17 @@
+{
+    "admin": {
+        "password": "1234",
+        "saldo": 1000.0,
+        "nombre": "Administrador"
+    },
+    "juan": {
+        "password": "5678",
+        "saldo": 500.0,
+        "nombre": "Juan Pérez"
+    },
+    "maria": {
+        "password": "abcd",
+        "saldo": 2500.0,
+        "nombre": "María López"
+    }
+}
